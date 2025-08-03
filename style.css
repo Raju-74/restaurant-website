@@ -1,0 +1,145 @@
+.head{
+    /* border:4px;border-color: red; */
+    position:fixed;
+    letter-spacing:4px; 
+    height: 2px;
+    font-size: 20px;
+    /* border-style:solid; */
+}
+.head1{
+
+ margin-left: 81%;
+    letter-spacing:4px; 
+    height: 2px;
+    size: 10px;
+    position: fixed;
+   
+}
+.head2{
+
+ margin-left: 95%;
+    letter-spacing:4px; 
+    height: 2px;
+    size: 10px;
+    position: fixed;
+   
+}
+.head3{
+
+ margin-left: 87%;
+    letter-spacing:4px; 
+    height: 2px;
+    size: 10px;
+    position: fixed;
+   
+}
+.img1{
+    width: 400;
+    height: auto;
+    /* border: 2px red solid; */
+    margin-top: 100px;
+ padding-left: 150px;
+ 
+ 
+}
+
+.abc{
+    height: 70%;
+    /* border: 2px red solid; */
+    width: 600px;
+    display:inline-block
+    
+}
+.abcd{
+        /* font-family: "Playfair Display";
+    letter-spacing: 5px; */
+    height: 761px;
+    width: 550px;
+    /* border: 2px red solid; */
+    display:inline-block;
+    margin-left: 100px;
+     
+}
+.abcd>h1,h5{
+       font-family: "Playfair Display";
+    letter-spacing: 5px;
+}
+.abcd>h5,h1{
+       font-family: "Playfair Display";
+    letter-spacing: 5px;
+}
+.abcd p{
+font-family:'Times New Roman', Times, serif;
+font-size: 25px;
+}
+.efg{
+    margin-top: 90px;
+  /* border: 2px red solid; */
+  height: 700px;
+}
+.bcd{
+  /* border: 2px red solid; */
+  height: 700px;  
+}
+.bcd{
+    /* border:2px red solid; */
+    height: 650px;
+    width: 550px;
+    display: inline-block;
+    margin-left: 70px;
+}
+.ghi{
+    margin-left: 160px;
+     /* border:2px red solid; */
+    height: 640px;
+    width: 550px;
+    display: inline-block;
+}
+.ghi img{
+    width: 500px;
+    height: 700px;
+    margin-bottom: 15px;
+    margin-right: 100px;
+}
+.container4{
+    /* border: 2px solid red; */
+    height: 750px;
+    padding-left: 200px;
+   padding-top: 100px;
+   padding-right: 200px;
+   margin-top: 50px;
+}
+.container4_1{
+    /* border: red 2px solid; */
+    font-size: 15px;
+}
+.container4_2{
+    /* border: 2px solid red; */
+    margin-top: 20px;
+    font-size: 15px;
+}
+.container4_3{
+    /* border: 2px solid red; */
+    margin-top: 20px;
+    font-size: 16px;
+    color: #607d8b;
+}
+.container4_4{
+    /* border: 2px solid red; */
+    margin-top: 20px;
+    font-size: 15px;
+}
+.container4_5{
+    /* border: 2px solid red; */
+    margin-top: 20px;
+    font-size: 15px;
+    
+}
+.button{
+    padding-top: 10px;
+    size: 20px;
+}
+
+
+
+
